@@ -4,4 +4,4 @@ At present, some features of Core require manual testing of a release before it 
 
 Follow the instructions below to complete the manual testing checklist for a Core release:
 1. Deploy the release in question to beta.core.vatsim.uk
-2. Log in to [TBD] to verify login functionality and SSO functionality between Core and other UK services.
+2. Log in to [https://sso-demo.beta.vatsim.uk/](https://sso-demo.beta.vatsim.uk/) to verify login functionality and SSO functionality between Core and other UK services.
