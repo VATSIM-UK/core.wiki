@@ -21,3 +21,20 @@ You may use the default `homestead` database, or configure one specifically for 
 Ensure you read through the rest of the Homestead documentation to familiarise yourself with the system, and gain some helpful hints and tips.
 
 ## Deploying and Configuring Core on Homestead
+
+To get started, SSH into your new Homestead box, and navigate to the mapped Core repository (i.e. the folder you mapped in the previous section).
+
+### The `.env` File
+
+Within Homestead, copy `.env.example` to `.env`. The following configuration options should be set/changed:
+
+`APP_ENV=local` - ensure you set the application environment to `local`
+`APP_DEBUG=true` - the application should be in debug mode while you develop, to give you information on any issues or errors that occur
+`APP_DEBUGBAR=false` - for performance reasons, you should keep the debug bar to false unless you have a need for it
+`APP_URL=<your_url>` - set the `APP_URL` to the same URL you configured in the `sites:` section of `Homestead.yaml`
+
+`CACHE_DRIVER=file` - to keep things simple, you should use file caching
+`SESSION_DRIVER=file` - to keep things simple, you should use session files
+`QUEUE_DRIVER=sync` - to keep things simple, you should use the sync queue for jobs (all jobs will be processed immediately when they are fired, within the same request)
+
+[WIP]
