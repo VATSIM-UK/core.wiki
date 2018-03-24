@@ -62,6 +62,10 @@ Once the `.env` file has been configured, you can proceed to properly install an
 1. Run `npm run dev` to compile the front-end assets/resources.
 1. Confirm you can now visit the application and log in from your host machine, using credentials from [https://forums.vatsim.net/viewtopic.php?f=134&t=64909](https://forums.vatsim.net/viewtopic.php?f=134&t=64909).
 
+## Gaining Admin Access
+
+If you need to gain admin access to your local deployment, you will need to add the applicable `user_id` and `role_id` to the `mship_account_role` table. Be aware when using the wildcard role, as this will prevent you from identifying any permission or authorization errors.
+
 # PhpStorm
 
 Configuring PhpStorm to work with Homestead will make your life much, much easier. You will be able to debug scripts and run tests, including code coverage, from inside PhpStorm, with everything continuing to be hosted by and run on the Homestead VM.
