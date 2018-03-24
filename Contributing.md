@@ -1,37 +1,31 @@
-[Migrated from the repo - to update]
+# Overview
 
-## Contributing to the code
+When you pick up an issue to work on, it will already have been triaged with the branch name you should use, and the branch you should use as a base. Typically, this will follow [gitflow](http://nvie.com/posts/a-successful-git-branching-model/) principles.
 
-It is expected that you will follow the GitFlow Workflow for managing the repository, but here's some important points:
+If you wish to start contributing, visit [https://github.com/VATSIM-UK/core/wiki/Reporting-and-Tracking-Issues](https://github.com/VATSIM-UK/core/wiki/Reporting-and-Tracking-Issues) for information on picking up new issues to work on.
 
-* A new feature should branch `development` into a `feature/<JIRA-ISSUE-ID>-<name>` branch
-* On completion it should be merged **not rebased** with development
-* You may see us creating `release/<version>` branches - this is where final testing will occur.
-* Where an issue is **assigned** to somebody it means they're working on it.  Speak to them before trying to contribute.
-* If you want to work on an issue. Comment on the issue asking to work on it and a member of the team will add you to the project as a Contributor. This will then allow you to work on the ticket and update it as you go.
-* Any code change **must** have an associated issue detailing (in full) why the change is being made
-* Commits should ideally be "atomic" in nature
- * A good article explaining atomic commits and their benefits can be viewed [here](https://www.freshconsulting.com/atomic-commits/)
- * Atomic commits allow project maintainers (and you!) to roll back small parts of changes made without having widespread knock-on effects, among other benefits
- * Each task that needs completing should go into a separate commit
- * For example, if you're fixing a bug and making a layout change in one branch, you would do the layout change in one commit and the bug fix in another
- * Ideally, you should only commit when a particular task is completed, though this may not happen for perfectly valid reasons. More commits are preferable to less.
+# Branching
 
-## Testing
+* A new feature should branch from `develop` to `feature/<JIRA-ISSUE-ID>-<name>`
+* On completion, it will be merged (`--no-ff`) with `develop`
+* Final testing before release occurs on `release/<version>` branches
+* Once a branch has been merged, it should not receive any further commits, regardless of how much time has passed - to contribute further, you will need to start another branch off of `develop`
 
-When writing your modifications for a single issue, or an entire feature, it is expected that your contribution is supported with associated Unit Tests.
+# Committing
 
-There may be times that a test is already written - in these circumstances it is acceptable to contribute without adding an additional test.
+* All code changes should be specific to the issue the branch/PR is for. If they address a separate issue, you should either use a separate branch, or check before you use the same branch for both issues.
+* For guidance on how to describe and format your commits, see [https://chris.beams.io/posts/git-commit/](https://chris.beams.io/posts/git-commit/).
+* Until you submit a PR, your branch is yours, regardless of whether it has been pushed. Feel free to rebase and force push as necessary to clean things up, unless you have submitted a PR, or unless someone else is working with you on the same branch.
+
+# Testing
+
+All code should be covered by the appropriate tests. For guidance on testing your code, visit [https://github.com/VATSIM-UK/core/wiki/Testing](https://github.com/VATSIM-UK/core/wiki/Testing).
 
 ## Pull Requests
 
-We welcome merge requests with fixes and improvements to the project.  The features we really would like public support on are marked with ["up-for-grabs"](https://vatsimuk.atlassian.net/browse/CORE-26?jql=project%20%3D%20CORE%20AND%20labels%20%3D%20up-for-grabs%20order%20by%20lastViewed%20DESC) but other improvements are also welcome - please ensure you read over the merge work-flow below.
+Any pull requests should be for issues that you have been assigned (see [https://github.com/VATSIM-UK/core/wiki/Reporting-and-Tracking-Issues](https://github.com/VATSIM-UK/core/wiki/Reporting-and-Tracking-Issues). If you want to contribute something which doesn't yet have an issue, please first open an issue and wait for it to be approved and assigned.
 
-If you wish to add a new feature or you spot a bug that you wish to fix, **please open an issue for it first** in the [CORE project](https://vatsimuk.atlassian.net/projects/CORE/issues).
-
-**Note:** You will need to signup to create issues within the project. See [Issue Tracking](ISSUE_TRACKING.md) for more information.
-
-The work-flow for submitting a new merge request is designed to be simple, but also ensure consistency from **all** contributors:
+Please use the following workflow for pull requests:
 
 * Fork the project into your personal space on GitHub.com
 * Create a new branch. You should include the JIRA issue ID in your branch name (e.g. `CORE-33-<branch name>`).
@@ -46,4 +40,4 @@ The work-flow for submitting a new merge request is designed to be simple, but a
 * It is expected that all submissions have associated test cases.
 * Be prepared to answer any questions about your PR when it is reviewed for acceptance.
 
-**If you are actively working on a large change** consider creating the PR early but prefixing it with [WIP] as this will prevent it from being accepted *but* let other people know you're working on that issue.
+Sometimes, it may be beneficial when working on a large issue with multiple contributors to open a new PR, and mark it with [WIP]. WIP PRs will not be reviewed or merged until the [WIP] has been removed.
