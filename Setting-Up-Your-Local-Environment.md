@@ -24,6 +24,12 @@ Ensure you read through the rest of the Homestead documentation to familiarise y
 
 To get started, SSH into your new Homestead box, and navigate to the mapped Core repository (i.e. the folder you mapped in the previous section).
 
+## Installing Node
+
+You should use `nvm` to manage the version of Node (and, more specifically, `npm`) which you use with the project. To install `nvm`, visit [https://github.com/creationix/nvm/blob/master/README.md](https://github.com/creationix/nvm/blob/master/README.md) and run the install script.
+
+If a `.nvmrc` file is present, you should simply run `nvm install`. If not, run `nvm install stable`.
+
 ## The `.env` File
 
 Within Homestead, copy `.env.example` to `.env`. The following configuration options should be set/changed:
