@@ -60,4 +60,10 @@ Once the `.env` file has been configured, you can proceed to properly install an
 
 Configuring PhpStorm to work with Homestead will make your life much, much easier. You will be able to debug scripts and run tests, including code coverage, from inside PhpStorm, with everything continuing to be hosted by and run on the Homestead VM.
 
-## Configuring X [WIP]
+## Configuring Debugging with Xdebug
+
+[WIP]
+
+## Configuring Remote PHPUnit
+
+[WIP]
