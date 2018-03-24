@@ -25,19 +25,9 @@ All code should be covered by the appropriate tests. For guidance on testing you
 
 Any pull requests should be for issues that you have been assigned (see [https://github.com/VATSIM-UK/core/wiki/Reporting-and-Tracking-Issues](https://github.com/VATSIM-UK/core/wiki/Reporting-and-Tracking-Issues). If you want to contribute something which doesn't yet have an issue, please first open an issue and wait for it to be approved and assigned.
 
-Please use the following workflow for pull requests:
-
-* Fork the project into your personal space on GitHub.com
-* Create a new branch. You should include the JIRA issue ID in your branch name (e.g. `CORE-33-<branch name>`).
- * The exception to this is where an entire feature is being tackled, spanning multiple issues.  In this case you can create a feature branch which links up to the feature's associated JIRA 'Epic' Issue ID (e.g. `feature/CORE-33-<branch name>`)
-* Commit your changes
-* **Add any important steps that must be followed on deployment to the README.md file**
-* Push the commit(s) to your fork
-* Submit a Pull Request (PR) to **our** development branch
-* The PR title should describe the change that has been made.
-  * If you have **not** named your branch in way that links to the task's associated JIRA Issue, you **must** include the JIRA Issue ID in the PR's title. (e.g. `CORE-33 Documentation Updates`). *If your branch is linked to a JIRA issue, your associated Pull Request will be automatically linked*.
-* The PR description should confirm what changes have been made, how you know they're correct (with references)
-* It is expected that all submissions have associated test cases.
-* Be prepared to answer any questions about your PR when it is reviewed for acceptance.
-
-Sometimes, it may be beneficial when working on a large issue with multiple contributors to open a new PR, and mark it with [WIP]. WIP PRs will not be reviewed or merged until the [WIP] has been removed.
+Please be aware of the following:
+* Any configuration changes or additional deployment steps must be added to the `README.md` file.
+* The PR title should describe the change that has been made, and should include the JIRA issue tag (e.g. `CORE-33 Documentation Updates`).
+* The PR description should confirm what changes have been made, and include an explanation for any aspects of the PR you believe require clarification.
+* You should be prepared to answer any questions about your PR when it is reviewed, and to make any requested changes. Sometimes, you may disagree with a requested change - as the developer of the code, you may understand the code better, and be able to provide a counter-argument. Discussion is encouraged where there is not a general consensus.
+* Sometimes, it may be beneficial when working on a large issue with multiple contributors to open a new PR, and mark it with [WIP]. WIP PRs will not be reviewed or merged until the [WIP] has been removed.
