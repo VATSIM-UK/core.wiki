@@ -40,3 +40,13 @@ Within Homestead, copy `.env.example` to `.env`. The following configuration opt
 `MAIL_*` - these should be set to the appropriate Mailhog settings for local development (see the Homestead docs)
 
 `SSO_*` - these should match the 'vACC or above' credentials from [https://forums.vatsim.net/viewtopic.php?f=134&t=65319](https://forums.vatsim.net/viewtopic.php?f=134&t=65319). You should keep the certificate all on one line, and replace any new lines with `\n`
+
+### Installation/Deployment
+
+Once the `.env` file has been configured, you can proceed to properly install and initialise the application.
+1. Run `composer install` to install the PHP dependencies.
+1. Run `php artisan key:generate` to generate an application key for your `.env` file. Do not use the same key from another system, or for another system.
+1. Run `php artisan migrate` to migrate the database.
+1. Run `npm install` to install the node dependencies.
+1. Run `npm run dev` to compile the front-end assets/resources.
+1. Confirm you can now visit the application and log in from your host machine, using credentials from [https://forums.vatsim.net/viewtopic.php?f=134&t=64909](https://forums.vatsim.net/viewtopic.php?f=134&t=64909).
