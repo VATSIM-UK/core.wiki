@@ -37,4 +37,6 @@ Within Homestead, copy `.env.example` to `.env`. The following configuration opt
 `SESSION_DRIVER=file` - to keep things simple, you should use session files
 `QUEUE_DRIVER=sync` - to keep things simple, you should use the sync queue for jobs (all jobs will be processed immediately when they are fired, within the same request)
 
-[WIP]
+`MAIL_*` - these should be set to the appropriate Mailhog settings for local development (see the Homestead docs)
+
+`SSO_*` - these should match the 'vACC or above' credentials from [https://forums.vatsim.net/viewtopic.php?f=134&t=65319](https://forums.vatsim.net/viewtopic.php?f=134&t=65319). You should keep the certificate all on one line, and replace any new lines with `\n`
