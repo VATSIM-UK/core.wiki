@@ -1,8 +1,8 @@
-## Introduction
+# Introduction
 
 VATSIM UK uses and supports Laravel Homestead and PhpStorm for local development and deployment. This page details how to install and configure Homestead and PhpStorm, and how to deploy and configure the application within Homestead.
 
-## Laravel Homestead
+# Laravel Homestead
 
 All the information and steps necessary to install Homestead should be available from the Laravel documentation, at [https://laravel.com/docs/master/homestead](https://laravel.com/docs/master/homestead). Unless you are familiar with or prefer a different provider, we advise using the VirtualBox provider.
 
@@ -20,11 +20,11 @@ You may use the default `homestead` database, or configure one specifically for 
 
 Ensure you read through the rest of the Homestead documentation to familiarise yourself with the system, and gain some helpful hints and tips.
 
-## Deploying and Configuring Core on Homestead
+# Deploying and Configuring Core on Homestead
 
 To get started, SSH into your new Homestead box, and navigate to the mapped Core repository (i.e. the folder you mapped in the previous section).
 
-### The `.env` File
+## The `.env` File
 
 Within Homestead, copy `.env.example` to `.env`. The following configuration options should be set/changed:
 
@@ -46,7 +46,7 @@ Within Homestead, copy `.env.example` to `.env`. The following configuration opt
 
 `SSO_*` - these should match the 'vACC or above' credentials from [https://forums.vatsim.net/viewtopic.php?f=134&t=65319](https://forums.vatsim.net/viewtopic.php?f=134&t=65319). You should keep the certificate all on one line, and replace any new lines with `\n`
 
-### Installation/Deployment
+## Installation/Deployment
 
 Once the `.env` file has been configured, you can proceed to properly install and initialise the application.
 1. Run `composer install` to install the PHP dependencies.
@@ -55,3 +55,9 @@ Once the `.env` file has been configured, you can proceed to properly install an
 1. Run `npm install` to install the node dependencies.
 1. Run `npm run dev` to compile the front-end assets/resources.
 1. Confirm you can now visit the application and log in from your host machine, using credentials from [https://forums.vatsim.net/viewtopic.php?f=134&t=64909](https://forums.vatsim.net/viewtopic.php?f=134&t=64909).
+
+# PhpStorm
+
+Configuring PhpStorm to work with Homestead will make your life much, much easier. You will be able to debug scripts and run tests, including code coverage, from inside PhpStorm, with everything continuing to be hosted by and run on the Homestead VM.
+
+## Configuring X [WIP]
