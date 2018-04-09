@@ -28,7 +28,7 @@ To get started, SSH into your new Homestead box, and navigate to the mapped Core
 
 You should use `nvm` to manage the version of Node (and, more specifically, `npm`) which you use with the project. To install `nvm`, visit [https://github.com/creationix/nvm/blob/master/README.md](https://github.com/creationix/nvm/blob/master/README.md) and run the install script.
 
-If a `.nvmrc` file is present, you should simply run `nvm install`. If not, run `nvm install stable`.
+If a `.nvmrc` file is present in the project repository, you should simply change to the repository directory and run `nvm install`. If not, run `nvm install stable`.
 
 ## The `.env` File
 
