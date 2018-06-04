@@ -4,7 +4,7 @@ This document outlines the development process for the application.
 
 # Development and Releases
 
-After development of a feature (per Contributing.md), it will usually be merged into the `develop` branch with any other merged features.
+After development of a feature (per [Contributing](https://github.com/VATSIM-UK/core/wiki/Contributing)), it will usually be merged into the `develop` branch with any other merged features.
 
 Once the `develop` branch is at a stage where it is ready to be released, a new release branch will be created, and will go through release testing before being merged to `master`. During release testing, the Web Services Focus Group may be involved to help test any relevant changes.
 
