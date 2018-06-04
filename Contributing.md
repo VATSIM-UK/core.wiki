@@ -6,7 +6,7 @@ If you wish to start contributing, visit [https://github.com/VATSIM-UK/core/wiki
 
 # Development Guide
 
-Please familiarise yourself with the Development-Guide.md to understand how to write your code.
+Please familiarise yourself with the [Development Guide](https://github.com/VATSIM-UK/core/wiki/Development-Guide) to understand how to write your code.
 
 # Branching
 
