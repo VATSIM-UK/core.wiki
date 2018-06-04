@@ -10,6 +10,8 @@ Where possible, you should try to resolve dependencies through the service conta
 
 # Code Style
 
+Code style is typically handled by StyleCI, with the below exceptions. See: [Contributing - Styling (StyleCI)](https://github.com/VATSIM-UK/core/wiki/Contributing#styling-styleci)
+
 When attaching variables to a view, you should use `->with('name', $variable)`, instead of `->withName($variable)`.
 
 When attaching multiple variables to a view, this should be done with an array, rather than multiple `->with()` calls, e.g.
