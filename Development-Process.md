@@ -12,6 +12,6 @@ The latest commit on `master`, `develop` and any release branch should always be
 
 # Branching
 
-Branching is done based on http://nvie.com/posts/a-successful-git-branching-model/. Differences: hotfixes and releases are merged into master, and master is merged into development. Hotfixes and releases are never merged directly into development.
+Branching is done based on http://nvie.com/posts/a-successful-git-branching-model/. Differences: hotfixes and releases are merged into master, and master is then merged into develop. Hotfixes and releases are never merged directly into develop.
 
 Develop will always be used for the next release. If multiple releases are planned, a support branch will exist. For example, if master is v1.0, develop reflects what will be included in v1.1. However, if feature X is planned for v1.2 and is ready to merge, it will be merged into support/1.2, which is merged from develop. This is particularly useful for our v4.0.0 release.
